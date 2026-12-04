@@ -1,0 +1,148 @@
+{
+ "schema": "cain42.cdm.public_check.v1",
+ "checks": 28,
+ "passed": 28,
+ "failed": 0,
+ "results": [
+  {
+   "check": "https://cainstudio.online/cdm.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://cainstudio.online page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online/cdm-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://cainstudio.online snapshot seal/verdict",
+   "ok": true,
+   "detail": "785 COVERAGE_DIVIDEND_SUPPORTED"
+  },
+  {
+   "check": "https://cainstudio.online block in top stack",
+   "ok": true,
+   "detail": "rank=2 [('e463s', '787'), ('tct', '786'), ('cdm', '785'), ('halo', '784'), ('cgo', '782'), ('abp', '781')]"
+  },
+  {
+   "check": "https://cainstudio.online claim C-CDM",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online/cdm.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://mcpgate.online page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online/cdm-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://mcpgate.online snapshot seal/verdict",
+   "ok": true,
+   "detail": "785 COVERAGE_DIVIDEND_SUPPORTED"
+  },
+  {
+   "check": "https://mcpgate.online block in top stack",
+   "ok": true,
+   "detail": "rank=2 [('e463s', '787'), ('tct', '786'), ('cdm', '785'), ('halo', '784')]"
+  },
+  {
+   "check": "https://mcpgate.online claim C-CDM",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click/cdm.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://clawx.click page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click/cdm-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://clawx.click snapshot seal/verdict",
+   "ok": true,
+   "detail": "785 COVERAGE_DIVIDEND_SUPPORTED"
+  },
+  {
+   "check": "https://clawx.click block in top stack",
+   "ok": true,
+   "detail": "rank=2 [('e463s', '787'), ('tct', '786'), ('cdm', '785'), ('halo', '784'), ('cgo', '782'), ('abp', '781')]"
+  },
+  {
+   "check": "https://clawx.click claim C-CDM",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "hf/cdm.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "hf/cdm-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "hf snapshot seal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "hf homepage block",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

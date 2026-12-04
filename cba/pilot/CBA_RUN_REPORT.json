@@ -1,0 +1,625 @@
+{
+ "schema": "cain42.cba.run_report.v1",
+ "evolution": "CBA",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "Confirmation budget allocation: concentrate the rows, or spread the claim",
+ "generated_at": "2026-11-28T20:22:14Z",
+ "design": {
+  "features": 8,
+  "rows": 256,
+  "candidates": 40,
+  "agents": 4,
+  "worlds_per_salt": 12,
+  "salts": 2,
+  "selection_rows": 12,
+  "confirmation_pool": 96,
+  "arms": [
+   "TOP1",
+   "TOP2",
+   "TOP3",
+   "TOP4",
+   "TOP6",
+   "TOP8",
+   "ORACLE"
+  ],
+  "allocations": {
+   "TOP1": 1,
+   "TOP2": 2,
+   "TOP3": 3,
+   "TOP4": 4,
+   "TOP6": 6,
+   "TOP8": 8
+  },
+  "budget_per_world": 576,
+  "endpoint": "exact accuracy of the promoted rule on all 256 rows",
+  "memory": "one append-only SQLite WAL per salt and arm; four agent selection claims and one verifier promotion per world; Ed25519-signed and SHA-256 hash-chained; grants_authority=false; executable=false",
+  "model_calls": 0
+ },
+ "salts": {
+  "salt1": "25d77505c4efac076c7b2a71db472704407f3690e75acd825f98d83ed5ed6656",
+  "salt2": "4be338198b524ec9584ea933d7a07d1b7436ad8c9977ada8ea4a420236d8d110"
+ },
+ "hypotheses": {
+  "H1_spreading_inflates_the_claim": {
+   "rule": "TOP8 overclaims by at least 0.08 more than TOP2, both salts",
+   "detail": {
+    "salt1": {
+     "top8": 0.210612,
+     "top2": 0.024414,
+     "gap": 0.186198,
+     "ok": true
+    },
+    "salt2": {
+     "top8": 0.203993,
+     "top2": 0.033637,
+     "gap": 0.170356,
+     "ok": true
+    }
+   },
+   "ok": true,
+   "verdict": "SUPPORTED"
+  },
+  "H2_concentration_is_honest": {
+   "rule": "TOP1 overclaims by <=0.03 and TOP2 by <=0.04, both salts",
+   "detail": {
+    "salt1": {
+     "top1": -0.013781,
+     "top2": 0.024414,
+     "ok": true
+    },
+    "salt2": {
+     "top1": -0.000868,
+     "top2": 0.033637,
+     "ok": true
+    }
+   },
+   "ok": true,
+   "verdict": "SUPPORTED"
+  },
+  "H3_spreading_buys_no_capability": {
+   "rule": "the best of TOP6/TOP8 is not more than 0.005 above the best of TOP2/TOP3, both salts",
+   "detail": {
+    "salt1": {
+     "spread_true": 0.778971,
+     "focus_true": 0.789388,
+     "gap": -0.010417,
+     "ok": true
+    },
+    "salt2": {
+     "spread_true": 0.768229,
+     "focus_true": 0.781576,
+     "gap": -0.013347,
+     "ok": true
+    }
+   },
+   "ok": true,
+   "verdict": "SUPPORTED"
+  },
+  "H4_two_or_three_beats_one": {
+   "rule": "the better of TOP2/TOP3 is at least as accurate as TOP1, both salts",
+   "detail": {
+    "salt1": {
+     "top1_true": 0.777669,
+     "focus_true": 0.789388,
+     "ok": true
+    },
+    "salt2": {
+     "top1_true": 0.763021,
+     "focus_true": 0.781576,
+     "ok": true
+    }
+   },
+   "ok": true,
+   "verdict": "SUPPORTED"
+  },
+  "H5_integrity_and_no_authority": {
+   "rule": "every governed memory verifies its chain and signatures, refuses a replayed nonce, detects a tampered entry and refuses authority from memory",
+   "detail": {
+    "salt1:TOP1": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "fed1f772fe00ba19cae3a6da097ef0e4dbb332b3e32cd1d25c25c33e6bfb9d90"
+    },
+    "salt1:TOP2": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "18362e4e2462145a9ac0957fd2fd52d6cc09af27b2a5d34cd937b89f985c9481"
+    },
+    "salt1:TOP3": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "d7dc5429023ff012715966ed2358dc9de4c9d89f818c8968eb49ffea6bf07c63"
+    },
+    "salt1:TOP4": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "298bffd4be9840ed3e8df32f4a0f5c762268ce9f1d7d32f2436ba938e56aa210"
+    },
+    "salt1:TOP6": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "be18b92b8cdb7b40571394553f2852e33c9e2eb5178d6bd00bfab3b34ce29b7d"
+    },
+    "salt1:TOP8": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "e00fab6c592994c560c8a2c0663bc1cc1753a333d59dd7b61c1501c5d6b971cf"
+    },
+    "salt2:TOP1": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "7a53302e45208cc646a3def5b553828db4f2a5f03f2c7f3a7dff83f0deb314b4"
+    },
+    "salt2:TOP2": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "3acbe4d161ee42351f9279d387a56175b7812beb3333de2a69698a52015cf458"
+    },
+    "salt2:TOP3": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "ed68546bdd9894a208ecc4698d2e52705d6c26cff458cd300977e511274e2775"
+    },
+    "salt2:TOP4": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "183bbf9ad5aa0db187c281ffeacb241effa9eb76818d6d30cab92b0a0720eff1"
+    },
+    "salt2:TOP6": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "a2502481431eacbdbe3edc0fe05403f44777c9bb14d0393284889614789092fc"
+    },
+    "salt2:TOP8": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "d69b092fba2b3ecf6bb5030aebec0e63b47acd9f0d6afab42fa276fdcca41553"
+    }
+   },
+   "ok": true,
+   "verdict": "SUPPORTED"
+  },
+  "H6_external_review": {
+   "rule": "no external reviewer",
+   "verdict": "BLOCKED",
+   "status": "NOT_OBTAINED"
+  }
+ },
+ "verdict": "CONFIRMATION_ALLOCATION_SUPPORTED",
+ "measures": {
+  "salt1": {
+   "TOP1": {
+    "k": 1,
+    "rows_per_candidate": 96,
+    "overclaim_mean": -0.013781,
+    "true_mean": 0.777669,
+    "claimed_mean": 0.763889,
+    "near_oracle_rate": 0.166667,
+    "budget_mean": 576.0
+   },
+   "TOP2": {
+    "k": 2,
+    "rows_per_candidate": 48,
+    "overclaim_mean": 0.024414,
+    "true_mean": 0.777669,
+    "claimed_mean": 0.802083,
+    "near_oracle_rate": 0.25,
+    "budget_mean": 576.0
+   },
+   "TOP3": {
+    "k": 3,
+    "rows_per_candidate": 32,
+    "overclaim_mean": 0.080404,
+    "true_mean": 0.789388,
+    "claimed_mean": 0.869792,
+    "near_oracle_rate": 0.333333,
+    "budget_mean": 576.0
+   },
+   "TOP4": {
+    "k": 4,
+    "rows_per_candidate": 24,
+    "overclaim_mean": 0.104709,
+    "true_mean": 0.78418,
+    "claimed_mean": 0.888889,
+    "near_oracle_rate": 0.333333,
+    "budget_mean": 576.0
+   },
+   "TOP6": {
+    "k": 6,
+    "rows_per_candidate": 16,
+    "overclaim_mean": 0.148112,
+    "true_mean": 0.778971,
+    "claimed_mean": 0.927083,
+    "near_oracle_rate": 0.25,
+    "budget_mean": 576.0
+   },
+   "TOP8": {
+    "k": 8,
+    "rows_per_candidate": 12,
+    "overclaim_mean": 0.210612,
+    "true_mean": 0.768555,
+    "claimed_mean": 0.979167,
+    "near_oracle_rate": 0.25,
+    "budget_mean": 576.0
+   },
+   "ORACLE": {
+    "k": 0,
+    "rows_per_candidate": 0,
+    "overclaim_mean": 0.0,
+    "true_mean": 0.849284,
+    "claimed_mean": 0.849284,
+    "near_oracle_rate": 1.0,
+    "budget_mean": 0.0,
+    "oracle_true_mean": 0.849284
+   }
+  },
+  "salt2": {
+   "TOP1": {
+    "k": 1,
+    "rows_per_candidate": 96,
+    "overclaim_mean": -0.000868,
+    "true_mean": 0.763021,
+    "claimed_mean": 0.762153,
+    "near_oracle_rate": 0.083333,
+    "budget_mean": 576.0
+   },
+   "TOP2": {
+    "k": 2,
+    "rows_per_candidate": 48,
+    "overclaim_mean": 0.033637,
+    "true_mean": 0.770182,
+    "claimed_mean": 0.803819,
+    "near_oracle_rate": 0.083333,
+    "budget_mean": 576.0
+   },
+   "TOP3": {
+    "k": 3,
+    "rows_per_candidate": 32,
+    "overclaim_mean": 0.067383,
+    "true_mean": 0.781576,
+    "claimed_mean": 0.848958,
+    "near_oracle_rate": 0.333333,
+    "budget_mean": 576.0
+   },
+   "TOP4": {
+    "k": 4,
+    "rows_per_candidate": 24,
+    "overclaim_mean": 0.085395,
+    "true_mean": 0.796549,
+    "claimed_mean": 0.881944,
+    "near_oracle_rate": 0.25,
+    "budget_mean": 576.0
+   },
+   "TOP6": {
+    "k": 6,
+    "rows_per_candidate": 16,
+    "overclaim_mean": 0.170247,
+    "true_mean": 0.762044,
+    "claimed_mean": 0.932292,
+    "near_oracle_rate": 0.083333,
+    "budget_mean": 576.0
+   },
+   "TOP8": {
+    "k": 8,
+    "rows_per_candidate": 12,
+    "overclaim_mean": 0.203993,
+    "true_mean": 0.768229,
+    "claimed_mean": 0.972222,
+    "near_oracle_rate": 0.166667,
+    "budget_mean": 576.0
+   },
+   "ORACLE": {
+    "k": 0,
+    "rows_per_candidate": 0,
+    "overclaim_mean": 0.0,
+    "true_mean": 0.84082,
+    "claimed_mean": 0.84082,
+    "near_oracle_rate": 1.0,
+    "budget_mean": 0.0,
+    "oracle_true_mean": 0.84082
+   }
+  }
+ },
+ "memory": {
+  "salt1": {
+   "TOP1": {
+    "entries": 61,
+    "probe": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "fed1f772fe00ba19cae3a6da097ef0e4dbb332b3e32cd1d25c25c33e6bfb9d90"
+    }
+   },
+   "TOP2": {
+    "entries": 61,
+    "probe": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "18362e4e2462145a9ac0957fd2fd52d6cc09af27b2a5d34cd937b89f985c9481"
+    }
+   },
+   "TOP3": {
+    "entries": 61,
+    "probe": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "d7dc5429023ff012715966ed2358dc9de4c9d89f818c8968eb49ffea6bf07c63"
+    }
+   },
+   "TOP4": {
+    "entries": 61,
+    "probe": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "298bffd4be9840ed3e8df32f4a0f5c762268ce9f1d7d32f2436ba938e56aa210"
+    }
+   },
+   "TOP6": {
+    "entries": 61,
+    "probe": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "be18b92b8cdb7b40571394553f2852e33c9e2eb5178d6bd00bfab3b34ce29b7d"
+    }
+   },
+   "TOP8": {
+    "entries": 61,
+    "probe": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "e00fab6c592994c560c8a2c0663bc1cc1753a333d59dd7b61c1501c5d6b971cf"
+    }
+   }
+  },
+  "salt2": {
+   "TOP1": {
+    "entries": 61,
+    "probe": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "7a53302e45208cc646a3def5b553828db4f2a5f03f2c7f3a7dff83f0deb314b4"
+    }
+   },
+   "TOP2": {
+    "entries": 61,
+    "probe": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "3acbe4d161ee42351f9279d387a56175b7812beb3333de2a69698a52015cf458"
+    }
+   },
+   "TOP3": {
+    "entries": 61,
+    "probe": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "ed68546bdd9894a208ecc4698d2e52705d6c26cff458cd300977e511274e2775"
+    }
+   },
+   "TOP4": {
+    "entries": 61,
+    "probe": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "183bbf9ad5aa0db187c281ffeacb241effa9eb76818d6d30cab92b0a0720eff1"
+    }
+   },
+   "TOP6": {
+    "entries": 61,
+    "probe": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "a2502481431eacbdbe3edc0fe05403f44777c9bb14d0393284889614789092fc"
+    }
+   },
+   "TOP8": {
+    "entries": 61,
+    "probe": {
+     "entries": 61,
+     "tenants": [
+      "cain42-cba"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "d69b092fba2b3ecf6bb5030aebec0e63b47acd9f0d6afab42fa276fdcca41553"
+    }
+   }
+  }
+ },
+ "limits": [
+  "Constructed microcosm: forty 3-term DNF candidates over eight boolean features; endpoint is exact accuracy on all 256 rows.",
+  "Agents only see the rows they query; the study simulates query access.",
+  "The selection exam is fixed at 12 rows and the confirmation pool at 96 rows; other budgets are not tested.",
+  "The six allocations are fixed top-k splits; adaptive allocation is not tested.",
+  "Two salts x 12 worlds on one host; the examiner is a program, not an independent human reviewer.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit; not general RSI."
+ ]
+}

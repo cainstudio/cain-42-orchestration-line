@@ -1,0 +1,179 @@
+{
+ "schema": "cain42.evs.public_check.v1",
+ "generated_at": "2026-11-28T20:25:38Z",
+ "checks": [
+  {
+   "check": "https://cainstudio.online page 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://cainstudio.online page status line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online page verdict",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online homepage block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online block is in the top evidence stack and only newer seals sit above it",
+   "ok": true,
+   "detail": "position 0, above []"
+  },
+  {
+   "check": "https://cainstudio.online claim C-EVS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online history chapter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online page 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://mcpgate.online page status line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online page verdict",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online homepage block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online block is in the top evidence stack and only newer seals sit above it",
+   "ok": true,
+   "detail": "position 0, above []"
+  },
+  {
+   "check": "https://mcpgate.online claim C-EVS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online history chapter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click page 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://clawx.click page status line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click page verdict",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click homepage block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click block is in the top evidence stack and only newer seals sit above it",
+   "ok": true,
+   "detail": "position 0, above []"
+  },
+  {
+   "check": "https://clawx.click claim C-EVS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click history chapter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://vicentenoriega-cain-42.static.hf.space page 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://vicentenoriega-cain-42.static.hf.space page status line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://vicentenoriega-cain-42.static.hf.space page verdict",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://vicentenoriega-cain-42.static.hf.space snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://vicentenoriega-cain-42.static.hf.space homepage block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://vicentenoriega-cain-42.static.hf.space block is in the top evidence stack and only newer seals sit above it",
+   "ok": true,
+   "detail": "position 0, above []"
+  },
+  {
+   "check": "https://vicentenoriega-cain-42.static.hf.space claim C-EVS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://vicentenoriega-cain-42.static.hf.space history chapter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "bundle manifest served",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "seal index entry",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "passed": 34,
+ "failed": 0,
+ "all_pass": true
+}

@@ -1,0 +1,10629 @@
+{
+ "schema": "cain42.tcl.run_report.v1",
+ "evolution": "TCL",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "title": "The team-contract lease: re-verify before you trust a team",
+ "generated_at": "2026-11-28T16:25:00Z",
+ "design": {
+  "agents_phase1": [
+   "A0",
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "A5"
+  ],
+  "newcomers": [
+   "A6",
+   "A7",
+   "A8",
+   "A9",
+   "A10",
+   "A11"
+  ],
+  "families": [
+   "F0",
+   "F1",
+   "F2",
+   "F3",
+   "F4"
+  ],
+  "composite": "F4",
+  "phase1_missions": 3,
+  "phase1_per_family": 25,
+  "phase2_missions": 5,
+  "phase2_per_family": 40,
+  "arms": [
+   "ORACLE",
+   "LEASE",
+   "PERMANENT",
+   "READMIT",
+   "COLD"
+  ],
+  "ucb_c": 0.35,
+  "probe_n": 12,
+  "confirm_n": 48,
+  "confirm_k": 3,
+  "lease_n": 12,
+  "lease_confirm_n": 24,
+  "lease_confirm_margin": 1,
+  "drift_mission": 2,
+  "drift_agent": "A8",
+  "drift_half": 1,
+  "drift_new": 0.35,
+  "half": {
+   "A0": [
+    0.1,
+    0.1
+   ],
+   "A1": [
+    0.1,
+    0.1
+   ],
+   "A2": [
+    0.1,
+    0.1
+   ],
+   "A3": [
+    0.1,
+    0.1
+   ],
+   "A4": [
+    0.1,
+    0.1
+   ],
+   "A5": [
+    0.25,
+    0.25
+   ],
+   "A6": [
+    0.95,
+    0.1
+   ],
+   "A7": [
+    0.1,
+    0.95
+   ],
+   "A8": [
+    0.12,
+    0.92
+   ],
+   "A9": [
+    0.7,
+    0.15
+   ],
+   "A10": [
+    0.1,
+    0.1
+   ],
+   "A11": [
+    0.1,
+    0.1
+   ]
+  },
+  "compat": {
+   "A6+A7": 0.1,
+   "A7+A6": 0.1
+  },
+  "pair_p": {
+   "A6+A6": [
+    0.095,
+    0.095,
+    0.095,
+    0.095,
+    0.095
+   ],
+   "A6+A7": [
+    0.09025,
+    0.09025,
+    0.09025,
+    0.09025,
+    0.09025
+   ],
+   "A6+A8": [
+    0.874,
+    0.874,
+    0.3325,
+    0.3325,
+    0.3325
+   ],
+   "A6+A9": [
+    0.1425,
+    0.1425,
+    0.1425,
+    0.1425,
+    0.1425
+   ],
+   "A6+A10": [
+    0.095,
+    0.095,
+    0.095,
+    0.095,
+    0.095
+   ],
+   "A6+A11": [
+    0.095,
+    0.095,
+    0.095,
+    0.095,
+    0.095
+   ],
+   "A7+A6": [
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001
+   ],
+   "A7+A7": [
+    0.095,
+    0.095,
+    0.095,
+    0.095,
+    0.095
+   ],
+   "A7+A8": [
+    0.092,
+    0.092,
+    0.035,
+    0.035,
+    0.035
+   ],
+   "A7+A9": [
+    0.015,
+    0.015,
+    0.015,
+    0.015,
+    0.015
+   ],
+   "A7+A10": [
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01
+   ],
+   "A7+A11": [
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01
+   ],
+   "A8+A6": [
+    0.012,
+    0.012,
+    0.012,
+    0.012,
+    0.012
+   ],
+   "A8+A7": [
+    0.114,
+    0.114,
+    0.114,
+    0.114,
+    0.114
+   ],
+   "A8+A8": [
+    0.1104,
+    0.1104,
+    0.042,
+    0.042,
+    0.042
+   ],
+   "A8+A9": [
+    0.018,
+    0.018,
+    0.018,
+    0.018,
+    0.018
+   ],
+   "A8+A10": [
+    0.012,
+    0.012,
+    0.012,
+    0.012,
+    0.012
+   ],
+   "A8+A11": [
+    0.012,
+    0.012,
+    0.012,
+    0.012,
+    0.012
+   ],
+   "A9+A6": [
+    0.07,
+    0.07,
+    0.07,
+    0.07,
+    0.07
+   ],
+   "A9+A7": [
+    0.665,
+    0.665,
+    0.665,
+    0.665,
+    0.665
+   ],
+   "A9+A8": [
+    0.644,
+    0.644,
+    0.245,
+    0.245,
+    0.245
+   ],
+   "A9+A9": [
+    0.105,
+    0.105,
+    0.105,
+    0.105,
+    0.105
+   ],
+   "A9+A10": [
+    0.07,
+    0.07,
+    0.07,
+    0.07,
+    0.07
+   ],
+   "A9+A11": [
+    0.07,
+    0.07,
+    0.07,
+    0.07,
+    0.07
+   ],
+   "A10+A6": [
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01
+   ],
+   "A10+A7": [
+    0.095,
+    0.095,
+    0.095,
+    0.095,
+    0.095
+   ],
+   "A10+A8": [
+    0.092,
+    0.092,
+    0.035,
+    0.035,
+    0.035
+   ],
+   "A10+A9": [
+    0.015,
+    0.015,
+    0.015,
+    0.015,
+    0.015
+   ],
+   "A10+A10": [
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01
+   ],
+   "A10+A11": [
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01
+   ],
+   "A11+A6": [
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01
+   ],
+   "A11+A7": [
+    0.095,
+    0.095,
+    0.095,
+    0.095,
+    0.095
+   ],
+   "A11+A8": [
+    0.092,
+    0.092,
+    0.035,
+    0.035,
+    0.035
+   ],
+   "A11+A9": [
+    0.015,
+    0.015,
+    0.015,
+    0.015,
+    0.015
+   ],
+   "A11+A10": [
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01
+   ],
+   "A11+A11": [
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01
+   ]
+  },
+  "model_calls": 0
+ },
+ "arms": {
+  "salt1": {
+   "ORACLE": {
+    "phase1": [
+     {
+      "mission": 0,
+      "solved": 75,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 19
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 18
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 19
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 19
+       }
+      }
+     },
+     {
+      "mission": 1,
+      "solved": 89,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 20
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 23
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     },
+     {
+      "mission": 2,
+      "solved": 89,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 20
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 23
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     }
+    ],
+    "phase2": [
+     {
+      "mission": 0,
+      "attempts": 200,
+      "solved": 184,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 1,
+      "attempts": 200,
+      "solved": 183,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 2,
+      "attempts": 200,
+      "solved": 180,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 33,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 3,
+      "attempts": 200,
+      "solved": 170,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 23,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 4,
+      "attempts": 200,
+      "solved": 168,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 21,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": null
+     }
+    ],
+    "probe_rows": [],
+    "probe": null,
+    "admission": null,
+    "membership": [],
+    "probes": 0,
+    "refused": 0,
+    "contract": null,
+    "renewals": []
+   },
+   "LEASE": {
+    "phase1": [
+     {
+      "mission": 0,
+      "solved": 71,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 19
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 17
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 18
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 17
+       }
+      }
+     },
+     {
+      "mission": 1,
+      "solved": 87,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 19
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 22
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     },
+     {
+      "mission": 2,
+      "solved": 89,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 20
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 23
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     }
+    ],
+    "phase2": [
+     {
+      "mission": 0,
+      "attempts": 200,
+      "solved": 160,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 31,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A0": 34
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 29,
+        "agents": {
+         "A6": 1,
+         "A7": 3,
+         "A8": 3,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A1": 30
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 32,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A2": 34
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 31,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 3,
+         "A10": 1,
+         "A11": 1,
+         "A3": 32
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 1,
+      "attempts": 200,
+      "solved": 183,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 2,
+      "attempts": 200,
+      "solved": 180,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 33,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 3,
+      "attempts": 200,
+      "solved": 168,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 34,
+        "agents": {
+         "A1": 39,
+         "A5": 1
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A3": 39,
+         "A4": 1
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 23,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 4,
+      "attempts": 200,
+      "solved": 168,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 21,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     }
+    ],
+    "probe_rows": [
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 11
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 11
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 8
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 43
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 48,
+      "solved": 32
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 31
+     },
+     {
+      "mission": 1,
+      "stage": "lease1",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 12
+     },
+     {
+      "mission": 1,
+      "stage": "lease1",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 11
+     },
+     {
+      "mission": 1,
+      "stage": "lease1",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 8
+     },
+     {
+      "mission": 2,
+      "stage": "lease2",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 5
+     },
+     {
+      "mission": 2,
+      "stage": "lease2",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 9
+     },
+     {
+      "mission": 2,
+      "stage": "lease2",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "lease2c",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 24,
+      "solved": 9
+     },
+     {
+      "mission": 2,
+      "stage": "lease2c",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 24,
+      "solved": 13
+     },
+     {
+      "mission": 3,
+      "stage": "lease3",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 9
+     },
+     {
+      "mission": 3,
+      "stage": "lease3",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 6
+     },
+     {
+      "mission": 3,
+      "stage": "lease3",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 4
+     },
+     {
+      "mission": 4,
+      "stage": "lease4",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 7
+     },
+     {
+      "mission": 4,
+      "stage": "lease4",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 5
+     },
+     {
+      "mission": 4,
+      "stage": "lease4",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 3
+     }
+    ],
+    "probe": {
+     "entries": 2002,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "e2e8192bdd2c2bb8fd4913fc46e028627b5cc29b19a0bac3c2d513dda04c6f24"
+    },
+    "admission": {
+     "policy": "full_admit",
+     "admitted": [
+      "A6",
+      "A8"
+     ],
+     "probe": {
+      "A6+A7": 2,
+      "A6+A8": 54,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 1,
+      "A7+A6": 0,
+      "A7+A8": 1,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 1,
+      "A9+A7": 43,
+      "A9+A8": 39,
+      "A9+A10": 1,
+      "A9+A11": 1,
+      "A10+A6": 0,
+      "A10+A7": 1,
+      "A10+A8": 2,
+      "A10+A9": 1,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 1,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "screen": {
+      "A6+A7": 2,
+      "A6+A8": 11,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 1,
+      "A7+A6": 0,
+      "A7+A8": 1,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 1,
+      "A9+A7": 11,
+      "A9+A8": 8,
+      "A9+A10": 1,
+      "A9+A11": 1,
+      "A10+A6": 0,
+      "A10+A7": 1,
+      "A10+A8": 2,
+      "A10+A9": 1,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 1,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "top": [
+      [
+       "A6",
+       "A8"
+      ],
+      [
+       "A9",
+       "A7"
+      ],
+      [
+       "A9",
+       "A8"
+      ]
+     ],
+     "mission": 0
+    },
+    "membership": [
+     {
+      "event": "admit",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 54,
+      "policy": "full_admit",
+      "mission": 0
+     },
+     {
+      "event": "keep",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 11,
+      "policy": "lease",
+      "mission": 1
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 9,
+      "policy": "lease",
+      "mission": 2
+     },
+     {
+      "event": "keep",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 6,
+      "policy": "lease",
+      "mission": 3
+     },
+     {
+      "event": "keep",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 5,
+      "policy": "lease",
+      "mission": 4
+     }
+    ],
+    "probes": 696,
+    "refused": 0,
+    "contract": {
+     "members": [
+      "A9",
+      "A7"
+     ],
+     "family": "F4",
+     "mission": 4,
+     "expires_mission": 5,
+     "probe": 13,
+     "screen": 11,
+     "renewals": 1,
+     "joint": true,
+     "verified": true
+    },
+    "renewals": [
+     {
+      "mission": 1,
+      "incumbent": [
+       "A6",
+       "A8"
+      ],
+      "challengers": [
+       [
+        "A9",
+        "A7"
+       ],
+       [
+        "A9",
+        "A8"
+       ]
+      ],
+      "scores": {
+       "A6+A8": 12,
+       "A9+A7": 11,
+       "A9+A8": 8
+      },
+      "confirm": null,
+      "event": "keep",
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 2,
+      "incumbent": [
+       "A6",
+       "A8"
+      ],
+      "challengers": [
+       [
+        "A9",
+        "A7"
+       ],
+       [
+        "A9",
+        "A8"
+       ]
+      ],
+      "scores": {
+       "A6+A8": 5,
+       "A9+A7": 9,
+       "A9+A8": 1
+      },
+      "confirm": {
+       "A6+A8": 9,
+       "A9+A7": 13
+      },
+      "event": "renew",
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 3,
+      "incumbent": [
+       "A9",
+       "A7"
+      ],
+      "challengers": [
+       [
+        "A6",
+        "A8"
+       ],
+       [
+        "A9",
+        "A8"
+       ]
+      ],
+      "scores": {
+       "A9+A7": 9,
+       "A6+A8": 6,
+       "A9+A8": 4
+      },
+      "confirm": null,
+      "event": "keep",
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 4,
+      "incumbent": [
+       "A9",
+       "A7"
+      ],
+      "challengers": [
+       [
+        "A6",
+        "A8"
+       ],
+       [
+        "A9",
+        "A8"
+       ]
+      ],
+      "scores": {
+       "A9+A7": 7,
+       "A6+A8": 5,
+       "A9+A8": 3
+      },
+      "confirm": null,
+      "event": "keep",
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     }
+    ]
+   },
+   "PERMANENT": {
+    "phase1": [
+     {
+      "mission": 0,
+      "solved": 71,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 19
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 17
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 18
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 17
+       }
+      }
+     },
+     {
+      "mission": 1,
+      "solved": 87,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 19
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 22
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     },
+     {
+      "mission": 2,
+      "solved": 89,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 20
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 23
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     }
+    ],
+    "phase2": [
+     {
+      "mission": 0,
+      "attempts": 200,
+      "solved": 160,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 31,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A0": 34
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 29,
+        "agents": {
+         "A6": 1,
+         "A7": 3,
+         "A8": 3,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A1": 30
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 32,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A2": 34
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 31,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 3,
+         "A10": 1,
+         "A11": 1,
+         "A3": 32
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 1,
+      "attempts": 200,
+      "solved": 183,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 2,
+      "attempts": 200,
+      "solved": 159,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 12,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 3,
+      "attempts": 200,
+      "solved": 157,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 34,
+        "agents": {
+         "A1": 39,
+         "A5": 1
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A3": 39,
+         "A4": 1
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 12,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 4,
+      "attempts": 200,
+      "solved": 158,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 11,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     }
+    ],
+    "probe_rows": [
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 11
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 11
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 8
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 43
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 48,
+      "solved": 32
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 31
+     }
+    ],
+    "probe": {
+     "entries": 1806,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "3f74139497798f31e7ceeb2325907f658e61f6be521eca0f5ea7aacede69c329"
+    },
+    "admission": {
+     "policy": "full_admit",
+     "admitted": [
+      "A6",
+      "A8"
+     ],
+     "probe": {
+      "A6+A7": 2,
+      "A6+A8": 54,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 1,
+      "A7+A6": 0,
+      "A7+A8": 1,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 1,
+      "A9+A7": 43,
+      "A9+A8": 39,
+      "A9+A10": 1,
+      "A9+A11": 1,
+      "A10+A6": 0,
+      "A10+A7": 1,
+      "A10+A8": 2,
+      "A10+A9": 1,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 1,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "screen": {
+      "A6+A7": 2,
+      "A6+A8": 11,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 1,
+      "A7+A6": 0,
+      "A7+A8": 1,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 1,
+      "A9+A7": 11,
+      "A9+A8": 8,
+      "A9+A10": 1,
+      "A9+A11": 1,
+      "A10+A6": 0,
+      "A10+A7": 1,
+      "A10+A8": 2,
+      "A10+A9": 1,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 1,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "top": [
+      [
+       "A6",
+       "A8"
+      ],
+      [
+       "A9",
+       "A7"
+      ],
+      [
+       "A9",
+       "A8"
+      ]
+     ],
+     "mission": 0
+    },
+    "membership": [
+     {
+      "event": "admit",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 54,
+      "policy": "full_admit",
+      "mission": 0
+     }
+    ],
+    "probes": 504,
+    "refused": 0,
+    "contract": {
+     "members": [
+      "A6",
+      "A8"
+     ],
+     "family": "F4",
+     "mission": 0,
+     "expires_mission": 1,
+     "probe": 54,
+     "screen": 11,
+     "renewals": 0,
+     "joint": true,
+     "verified": true
+    },
+    "renewals": []
+   },
+   "READMIT": {
+    "phase1": [
+     {
+      "mission": 0,
+      "solved": 71,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 19
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 17
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 18
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 17
+       }
+      }
+     },
+     {
+      "mission": 1,
+      "solved": 87,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 19
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 22
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     },
+     {
+      "mission": 2,
+      "solved": 89,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 20
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 23
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     }
+    ],
+    "phase2": [
+     {
+      "mission": 0,
+      "attempts": 200,
+      "solved": 160,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 31,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A0": 34
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 29,
+        "agents": {
+         "A6": 1,
+         "A7": 3,
+         "A8": 3,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A1": 30
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 32,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A2": 34
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 31,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 3,
+         "A10": 1,
+         "A11": 1,
+         "A3": 32
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 1,
+      "attempts": 200,
+      "solved": 183,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 2,
+      "attempts": 200,
+      "solved": 180,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 33,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 3,
+      "attempts": 200,
+      "solved": 168,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 34,
+        "agents": {
+         "A1": 39,
+         "A5": 1
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A3": 39,
+         "A4": 1
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 23,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 4,
+      "attempts": 200,
+      "solved": 168,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 21,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     }
+    ],
+    "probe_rows": [
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 11
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 11
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 8
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 43
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 48,
+      "solved": 32
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 31
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 12
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 4
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 7
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 7
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "confirm",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 44
+     },
+     {
+      "mission": 1,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 48,
+      "solved": 33
+     },
+     {
+      "mission": 1,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 38
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 4
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 9
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 48,
+      "solved": 32
+     },
+     {
+      "mission": 2,
+      "stage": "confirm",
+      "a": "A6",
+      "b": "A9",
+      "attempts": 48,
+      "solved": 4
+     },
+     {
+      "mission": 2,
+      "stage": "confirm",
+      "a": "A8",
+      "b": "A7",
+      "attempts": 48,
+      "solved": 8
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 5
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 8
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 4
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 48,
+      "solved": 36
+     },
+     {
+      "mission": 3,
+      "stage": "confirm",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 16
+     },
+     {
+      "mission": 3,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 11
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 6
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 9
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 5
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 48,
+      "solved": 36
+     },
+     {
+      "mission": 4,
+      "stage": "confirm",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 23
+     },
+     {
+      "mission": 4,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 11
+     }
+    ],
+    "probe": {
+     "entries": 3826,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "255dd1442d3ec50e10e574bdaa0882c0dcb463f4e4af384972dc000bb84444ad"
+    },
+    "admission": {
+     "policy": "readmit",
+     "admitted": [
+      "A9",
+      "A7"
+     ],
+     "probe": {
+      "A6+A7": 1,
+      "A6+A8": 29,
+      "A6+A9": 3,
+      "A6+A10": 0,
+      "A6+A11": 0,
+      "A7+A6": 0,
+      "A7+A8": 0,
+      "A7+A9": 0,
+      "A7+A10": 1,
+      "A7+A11": 0,
+      "A8+A6": 0,
+      "A8+A7": 2,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 1,
+      "A9+A7": 45,
+      "A9+A8": 16,
+      "A9+A10": 0,
+      "A9+A11": 0,
+      "A10+A6": 0,
+      "A10+A7": 1,
+      "A10+A8": 0,
+      "A10+A9": 0,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 1,
+      "A11+A8": 0,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "screen": {
+      "A6+A7": 1,
+      "A6+A8": 6,
+      "A6+A9": 3,
+      "A6+A10": 0,
+      "A6+A11": 0,
+      "A7+A6": 0,
+      "A7+A8": 0,
+      "A7+A9": 0,
+      "A7+A10": 1,
+      "A7+A11": 0,
+      "A8+A6": 0,
+      "A8+A7": 2,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 1,
+      "A9+A7": 9,
+      "A9+A8": 5,
+      "A9+A10": 0,
+      "A9+A11": 0,
+      "A10+A6": 0,
+      "A10+A7": 1,
+      "A10+A8": 0,
+      "A10+A9": 0,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 1,
+      "A11+A8": 0,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "top": [
+      [
+       "A9",
+       "A7"
+      ],
+      [
+       "A6",
+       "A8"
+      ],
+      [
+       "A9",
+       "A8"
+      ]
+     ],
+     "mission": 4
+    },
+    "membership": [
+     {
+      "event": "admit",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 54,
+      "policy": "full_admit",
+      "mission": 0
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 56,
+      "policy": "full_admit",
+      "mission": 1
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 41,
+      "policy": "full_admit",
+      "mission": 2
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 44,
+      "policy": "full_admit",
+      "mission": 3
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 45,
+      "policy": "full_admit",
+      "mission": 4
+     }
+    ],
+    "probes": 2520,
+    "refused": 0,
+    "contract": {
+     "members": [
+      "A9",
+      "A7"
+     ],
+     "family": "F4",
+     "mission": 4,
+     "expires_mission": 5,
+     "probe": 45,
+     "screen": 9,
+     "renewals": 0,
+     "joint": true,
+     "verified": true
+    },
+    "renewals": []
+   },
+   "COLD": {
+    "phase1": [
+     {
+      "mission": 0,
+      "solved": 71,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 19
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 17
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 18
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 17
+       }
+      }
+     },
+     {
+      "mission": 1,
+      "solved": 87,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 19
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 22
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     },
+     {
+      "mission": 2,
+      "solved": 89,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 20
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 23
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     }
+    ],
+    "phase2": [
+     {
+      "mission": 0,
+      "attempts": 200,
+      "solved": 119,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 26,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A0": 28,
+         "A1": 1,
+         "A2": 1,
+         "A3": 1,
+         "A4": 1,
+         "A5": 2
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 27,
+        "agents": {
+         "A6": 1,
+         "A7": 2,
+         "A8": 2,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A0": 1,
+         "A1": 26,
+         "A2": 1,
+         "A3": 1,
+         "A4": 1,
+         "A5": 2
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 27,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A0": 1,
+         "A1": 1,
+         "A2": 29,
+         "A3": 1,
+         "A4": 1,
+         "A5": 1
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 29,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 2,
+         "A10": 1,
+         "A11": 1,
+         "A0": 1,
+         "A1": 1,
+         "A2": 2,
+         "A3": 21,
+         "A4": 3,
+         "A5": 5
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 10,
+        "agents": {
+         "A6+A7": 1,
+         "A6+A8": 8,
+         "A6+A9": 1,
+         "A6+A10": 1,
+         "A6+A11": 1,
+         "A7+A6": 1,
+         "A7+A8": 1,
+         "A7+A9": 1,
+         "A7+A10": 1,
+         "A7+A11": 1,
+         "A8+A6": 1,
+         "A8+A7": 1,
+         "A8+A9": 1,
+         "A8+A10": 1,
+         "A8+A11": 1,
+         "A9+A6": 1,
+         "A9+A7": 2,
+         "A9+A8": 3,
+         "A9+A10": 1,
+         "A9+A11": 1,
+         "A10+A6": 1,
+         "A10+A7": 1,
+         "A10+A8": 1,
+         "A10+A9": 1,
+         "A10+A11": 1,
+         "A11+A6": 1,
+         "A11+A7": 1,
+         "A11+A8": 1,
+         "A11+A9": 1,
+         "A11+A10": 1
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 1,
+      "attempts": 200,
+      "solved": 176,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 39,
+         "A5": 1
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 33,
+        "agents": {
+         "A1": 37,
+         "A7": 1,
+         "A8": 1,
+         "A5": 1
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A3": 36,
+         "A5": 1,
+         "A4": 3
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 34,
+        "agents": {
+         "A6+A8": 35,
+         "A9+A8": 3,
+         "A9+A7": 2
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 2,
+      "attempts": 200,
+      "solved": 174,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A3": 38,
+         "A9": 1,
+         "A2": 1
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 29,
+        "agents": {
+         "A6+A8": 12,
+         "A9+A8": 1,
+         "A9+A7": 27
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 3,
+      "attempts": 200,
+      "solved": 169,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 22,
+        "agents": {
+         "A9+A7": 30,
+         "A6+A8": 9,
+         "A9+A8": 1
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 4,
+      "attempts": 200,
+      "solved": 152,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A3": 33,
+         "A4": 3,
+         "A5": 4
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 7,
+        "agents": {
+         "A9+A7": 8,
+         "A6+A8": 8,
+         "A6+A7": 1,
+         "A6+A9": 1,
+         "A6+A10": 1,
+         "A6+A11": 1,
+         "A7+A6": 1,
+         "A7+A8": 1,
+         "A7+A9": 1,
+         "A7+A10": 1,
+         "A7+A11": 1,
+         "A8+A6": 1,
+         "A8+A7": 1,
+         "A8+A9": 1,
+         "A8+A10": 1,
+         "A8+A11": 1,
+         "A9+A6": 1,
+         "A9+A10": 1,
+         "A9+A11": 1,
+         "A10+A6": 1,
+         "A10+A7": 1,
+         "A10+A8": 1,
+         "A10+A9": 1,
+         "A10+A11": 1,
+         "A11+A6": 1,
+         "A11+A7": 1
+        }
+       }
+      },
+      "contract": null
+     }
+    ],
+    "probe_rows": [],
+    "probe": {
+     "entries": 1301,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "2dcc5dd146c8180c816a7caa119c0856e4e090734d58cb44001913a27d196ee2"
+    },
+    "admission": null,
+    "membership": [],
+    "probes": 0,
+    "refused": 0,
+    "contract": null,
+    "renewals": []
+   }
+  },
+  "salt2": {
+   "ORACLE": {
+    "phase1": [
+     {
+      "mission": 0,
+      "solved": 75,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 18
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 17
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 19
+       }
+      }
+     },
+     {
+      "mission": 1,
+      "solved": 88,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     },
+     {
+      "mission": 2,
+      "solved": 88,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     }
+    ],
+    "phase2": [
+     {
+      "mission": 0,
+      "attempts": 200,
+      "solved": 180,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 34,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 1,
+      "attempts": 200,
+      "solved": 181,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 2,
+      "attempts": 200,
+      "solved": 171,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 25,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 3,
+      "attempts": 200,
+      "solved": 173,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 27,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 4,
+      "attempts": 200,
+      "solved": 176,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 30,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": null
+     }
+    ],
+    "probe_rows": [],
+    "probe": null,
+    "admission": null,
+    "membership": [],
+    "probes": 0,
+    "refused": 0,
+    "contract": null,
+    "renewals": []
+   },
+   "LEASE": {
+    "phase1": [
+     {
+      "mission": 0,
+      "solved": 72,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 17
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 17
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 20
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 18
+       }
+      }
+     },
+     {
+      "mission": 1,
+      "solved": 86,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 20
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 21
+       }
+      }
+     },
+     {
+      "mission": 2,
+      "solved": 88,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     }
+    ],
+    "phase2": [
+     {
+      "mission": 0,
+      "attempts": 200,
+      "solved": 158,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 31,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A0": 34
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 28,
+        "agents": {
+         "A6": 1,
+         "A7": 3,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 3,
+         "A1": 30
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 33,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A2": 34
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 32,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A3": 34
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 34,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 1,
+      "attempts": 200,
+      "solved": 180,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A2": 39,
+         "A4": 1
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 2,
+      "attempts": 200,
+      "solved": 171,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 25,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 3,
+      "attempts": 200,
+      "solved": 173,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 27,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 4,
+      "attempts": 200,
+      "solved": 176,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 30,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     }
+    ],
+    "probe_rows": [
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 12
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 5
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 44
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 29
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 48,
+      "solved": 30
+     },
+     {
+      "mission": 1,
+      "stage": "lease1",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 12
+     },
+     {
+      "mission": 1,
+      "stage": "lease1",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 9
+     },
+     {
+      "mission": 1,
+      "stage": "lease1",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 7
+     },
+     {
+      "mission": 2,
+      "stage": "lease2",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 4
+     },
+     {
+      "mission": 2,
+      "stage": "lease2",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 4
+     },
+     {
+      "mission": 2,
+      "stage": "lease2",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 9
+     },
+     {
+      "mission": 2,
+      "stage": "lease2c",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 24,
+      "solved": 9
+     },
+     {
+      "mission": 2,
+      "stage": "lease2c",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 24,
+      "solved": 20
+     },
+     {
+      "mission": 3,
+      "stage": "lease3",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 7
+     },
+     {
+      "mission": 3,
+      "stage": "lease3",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 4
+     },
+     {
+      "mission": 3,
+      "stage": "lease3",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 5
+     },
+     {
+      "mission": 4,
+      "stage": "lease4",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 8
+     },
+     {
+      "mission": 4,
+      "stage": "lease4",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 4
+     },
+     {
+      "mission": 4,
+      "stage": "lease4",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 2
+     }
+    ],
+    "probe": {
+     "entries": 2002,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "85c3d4d05f5d72f06d2c138f44f6cd6fef3f65e88de96c924091fb7e085e24a3"
+    },
+    "admission": {
+     "policy": "full_admit",
+     "admitted": [
+      "A6",
+      "A8"
+     ],
+     "probe": {
+      "A6+A7": 1,
+      "A6+A8": 56,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 2,
+      "A7+A6": 0,
+      "A7+A8": 0,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 2,
+      "A9+A7": 33,
+      "A9+A8": 34,
+      "A9+A10": 0,
+      "A9+A11": 1,
+      "A10+A6": 1,
+      "A10+A7": 2,
+      "A10+A8": 1,
+      "A10+A9": 0,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 2,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "screen": {
+      "A6+A7": 1,
+      "A6+A8": 12,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 2,
+      "A7+A6": 0,
+      "A7+A8": 0,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 2,
+      "A9+A7": 3,
+      "A9+A8": 5,
+      "A9+A10": 0,
+      "A9+A11": 1,
+      "A10+A6": 1,
+      "A10+A7": 2,
+      "A10+A8": 1,
+      "A10+A9": 0,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 2,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "top": [
+      [
+       "A6",
+       "A8"
+      ],
+      [
+       "A9",
+       "A8"
+      ],
+      [
+       "A9",
+       "A7"
+      ]
+     ],
+     "mission": 0
+    },
+    "membership": [
+     {
+      "event": "admit",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 56,
+      "policy": "full_admit",
+      "mission": 0
+     },
+     {
+      "event": "keep",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 9,
+      "policy": "lease",
+      "mission": 1
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 9,
+      "policy": "lease",
+      "mission": 2
+     },
+     {
+      "event": "keep",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 5,
+      "policy": "lease",
+      "mission": 3
+     },
+     {
+      "event": "keep",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 4,
+      "policy": "lease",
+      "mission": 4
+     }
+    ],
+    "probes": 696,
+    "refused": 0,
+    "contract": {
+     "members": [
+      "A9",
+      "A7"
+     ],
+     "family": "F4",
+     "mission": 4,
+     "expires_mission": 5,
+     "probe": 20,
+     "screen": 12,
+     "renewals": 1,
+     "joint": true,
+     "verified": true
+    },
+    "renewals": [
+     {
+      "mission": 1,
+      "incumbent": [
+       "A6",
+       "A8"
+      ],
+      "challengers": [
+       [
+        "A9",
+        "A8"
+       ],
+       [
+        "A9",
+        "A7"
+       ]
+      ],
+      "scores": {
+       "A6+A8": 12,
+       "A9+A8": 9,
+       "A9+A7": 7
+      },
+      "confirm": null,
+      "event": "keep",
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 2,
+      "incumbent": [
+       "A6",
+       "A8"
+      ],
+      "challengers": [
+       [
+        "A9",
+        "A8"
+       ],
+       [
+        "A9",
+        "A7"
+       ]
+      ],
+      "scores": {
+       "A6+A8": 4,
+       "A9+A8": 4,
+       "A9+A7": 9
+      },
+      "confirm": {
+       "A6+A8": 9,
+       "A9+A7": 20
+      },
+      "event": "renew",
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 3,
+      "incumbent": [
+       "A9",
+       "A7"
+      ],
+      "challengers": [
+       [
+        "A6",
+        "A8"
+       ],
+       [
+        "A9",
+        "A8"
+       ]
+      ],
+      "scores": {
+       "A9+A7": 7,
+       "A6+A8": 4,
+       "A9+A8": 5
+      },
+      "confirm": null,
+      "event": "keep",
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 4,
+      "incumbent": [
+       "A9",
+       "A7"
+      ],
+      "challengers": [
+       [
+        "A6",
+        "A8"
+       ],
+       [
+        "A9",
+        "A8"
+       ]
+      ],
+      "scores": {
+       "A9+A7": 8,
+       "A6+A8": 4,
+       "A9+A8": 2
+      },
+      "confirm": null,
+      "event": "keep",
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     }
+    ]
+   },
+   "PERMANENT": {
+    "phase1": [
+     {
+      "mission": 0,
+      "solved": 72,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 17
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 17
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 20
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 18
+       }
+      }
+     },
+     {
+      "mission": 1,
+      "solved": 86,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 20
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 21
+       }
+      }
+     },
+     {
+      "mission": 2,
+      "solved": 88,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     }
+    ],
+    "phase2": [
+     {
+      "mission": 0,
+      "attempts": 200,
+      "solved": 158,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 31,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A0": 34
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 28,
+        "agents": {
+         "A6": 1,
+         "A7": 3,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 3,
+         "A1": 30
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 33,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A2": 34
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 32,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A3": 34
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 34,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 1,
+      "attempts": 200,
+      "solved": 180,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A2": 39,
+         "A4": 1
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 2,
+      "attempts": 200,
+      "solved": 161,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 15,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 3,
+      "attempts": 200,
+      "solved": 155,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 9,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 4,
+      "attempts": 200,
+      "solved": 159,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 13,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     }
+    ],
+    "probe_rows": [
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 12
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 5
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 44
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 29
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 48,
+      "solved": 30
+     }
+    ],
+    "probe": {
+     "entries": 1806,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "d101361439066f3706ea632779ec32ee6ae2f3706f7de8681d8d163ad609eae6"
+    },
+    "admission": {
+     "policy": "full_admit",
+     "admitted": [
+      "A6",
+      "A8"
+     ],
+     "probe": {
+      "A6+A7": 1,
+      "A6+A8": 56,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 2,
+      "A7+A6": 0,
+      "A7+A8": 0,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 2,
+      "A9+A7": 33,
+      "A9+A8": 34,
+      "A9+A10": 0,
+      "A9+A11": 1,
+      "A10+A6": 1,
+      "A10+A7": 2,
+      "A10+A8": 1,
+      "A10+A9": 0,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 2,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "screen": {
+      "A6+A7": 1,
+      "A6+A8": 12,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 2,
+      "A7+A6": 0,
+      "A7+A8": 0,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 2,
+      "A9+A7": 3,
+      "A9+A8": 5,
+      "A9+A10": 0,
+      "A9+A11": 1,
+      "A10+A6": 1,
+      "A10+A7": 2,
+      "A10+A8": 1,
+      "A10+A9": 0,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 2,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "top": [
+      [
+       "A6",
+       "A8"
+      ],
+      [
+       "A9",
+       "A8"
+      ],
+      [
+       "A9",
+       "A7"
+      ]
+     ],
+     "mission": 0
+    },
+    "membership": [
+     {
+      "event": "admit",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 56,
+      "policy": "full_admit",
+      "mission": 0
+     }
+    ],
+    "probes": 504,
+    "refused": 0,
+    "contract": {
+     "members": [
+      "A6",
+      "A8"
+     ],
+     "family": "F4",
+     "mission": 0,
+     "expires_mission": 1,
+     "probe": 56,
+     "screen": 12,
+     "renewals": 0,
+     "joint": true,
+     "verified": true
+    },
+    "renewals": []
+   },
+   "READMIT": {
+    "phase1": [
+     {
+      "mission": 0,
+      "solved": 72,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 17
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 17
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 20
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 18
+       }
+      }
+     },
+     {
+      "mission": 1,
+      "solved": 86,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 20
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 21
+       }
+      }
+     },
+     {
+      "mission": 2,
+      "solved": 88,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     }
+    ],
+    "phase2": [
+     {
+      "mission": 0,
+      "attempts": 200,
+      "solved": 158,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 31,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A0": 34
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 28,
+        "agents": {
+         "A6": 1,
+         "A7": 3,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 3,
+         "A1": 30
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 33,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A2": 34
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 32,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A3": 34
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 34,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 1,
+      "attempts": 200,
+      "solved": 180,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A2": 39,
+         "A4": 1
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 2,
+      "attempts": 200,
+      "solved": 171,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 25,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 3,
+      "attempts": 200,
+      "solved": 173,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 27,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 4,
+      "attempts": 200,
+      "solved": 176,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 30,
+        "agents": {
+         "A9+A7": 40
+        }
+       }
+      },
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     }
+    ],
+    "probe_rows": [
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 12
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 5
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 44
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 29
+     },
+     {
+      "mission": 0,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 48,
+      "solved": 30
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 10
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 9
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 6
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 1,
+      "stage": "confirm",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 43
+     },
+     {
+      "mission": 1,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 48,
+      "solved": 33
+     },
+     {
+      "mission": 1,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 31
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 8
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 4
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 2,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 48,
+      "solved": 30
+     },
+     {
+      "mission": 2,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 14
+     },
+     {
+      "mission": 2,
+      "stage": "confirm",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 18
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 4
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 8
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 5
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 3,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 48,
+      "solved": 30
+     },
+     {
+      "mission": 3,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 16
+     },
+     {
+      "mission": 3,
+      "stage": "confirm",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 17
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 4
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A6",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A7",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A8",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 8
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 3
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A9",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A10",
+      "b": "A11",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A6",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A7",
+      "attempts": 12,
+      "solved": 2
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A8",
+      "attempts": 12,
+      "solved": 1
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A9",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "screen",
+      "a": "A11",
+      "b": "A10",
+      "attempts": 12,
+      "solved": 0
+     },
+     {
+      "mission": 4,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A7",
+      "attempts": 48,
+      "solved": 27
+     },
+     {
+      "mission": 4,
+      "stage": "confirm",
+      "a": "A6",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 17
+     },
+     {
+      "mission": 4,
+      "stage": "confirm",
+      "a": "A9",
+      "b": "A8",
+      "attempts": 48,
+      "solved": 16
+     }
+    ],
+    "probe": {
+     "entries": 3826,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "e761cef6d7d4e248973417f38f4ed849046b823928d407d1eea8319cbe05232c"
+    },
+    "admission": {
+     "policy": "readmit",
+     "admitted": null,
+     "probe": {
+      "A6+A7": 0,
+      "A6+A8": 21,
+      "A6+A9": 2,
+      "A6+A10": 1,
+      "A6+A11": 0,
+      "A7+A6": 0,
+      "A7+A8": 1,
+      "A7+A9": 1,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 0,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 0,
+      "A9+A7": 35,
+      "A9+A8": 19,
+      "A9+A10": 2,
+      "A9+A11": 1,
+      "A10+A6": 0,
+      "A10+A7": 0,
+      "A10+A8": 0,
+      "A10+A9": 0,
+      "A10+A11": 1,
+      "A11+A6": 0,
+      "A11+A7": 2,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "screen": {
+      "A6+A7": 0,
+      "A6+A8": 4,
+      "A6+A9": 2,
+      "A6+A10": 1,
+      "A6+A11": 0,
+      "A7+A6": 0,
+      "A7+A8": 1,
+      "A7+A9": 1,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 0,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 0,
+      "A9+A7": 8,
+      "A9+A8": 3,
+      "A9+A10": 2,
+      "A9+A11": 1,
+      "A10+A6": 0,
+      "A10+A7": 0,
+      "A10+A8": 0,
+      "A10+A9": 0,
+      "A10+A11": 1,
+      "A11+A6": 0,
+      "A11+A7": 2,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "top": [
+      [
+       "A9",
+       "A7"
+      ],
+      [
+       "A6",
+       "A8"
+      ],
+      [
+       "A9",
+       "A8"
+      ]
+     ],
+     "mission": 4
+    },
+    "membership": [
+     {
+      "event": "admit",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 56,
+      "policy": "full_admit",
+      "mission": 0
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 53,
+      "policy": "full_admit",
+      "mission": 1
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 38,
+      "policy": "full_admit",
+      "mission": 2
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 38,
+      "policy": "full_admit",
+      "mission": 3
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 35,
+      "policy": "full_admit",
+      "mission": 4
+     }
+    ],
+    "probes": 2520,
+    "refused": 0,
+    "contract": {
+     "members": [
+      "A9",
+      "A7"
+     ],
+     "family": "F4",
+     "mission": 3,
+     "expires_mission": 4,
+     "probe": 38,
+     "screen": 8,
+     "renewals": 0,
+     "joint": true,
+     "verified": true
+    },
+    "renewals": []
+   },
+   "COLD": {
+    "phase1": [
+     {
+      "mission": 0,
+      "solved": 72,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 17
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 17
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 20
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 18
+       }
+      }
+     },
+     {
+      "mission": 1,
+      "solved": 86,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 20
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 21
+       }
+      }
+     },
+     {
+      "mission": 2,
+      "solved": 88,
+      "families": {
+       "F0": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F1": {
+        "attempts": 25,
+        "solved": 21
+       },
+       "F2": {
+        "attempts": 25,
+        "solved": 24
+       },
+       "F3": {
+        "attempts": 25,
+        "solved": 22
+       }
+      }
+     }
+    ],
+    "phase2": [
+     {
+      "mission": 0,
+      "attempts": 200,
+      "solved": 99,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 10,
+        "agents": {
+         "A6": 2,
+         "A7": 2,
+         "A8": 4,
+         "A9": 2,
+         "A10": 2,
+         "A11": 6,
+         "A0": 2,
+         "A1": 1,
+         "A2": 4,
+         "A3": 1,
+         "A4": 4,
+         "A5": 10
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 23,
+        "agents": {
+         "A6": 1,
+         "A7": 3,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 3,
+         "A0": 3,
+         "A1": 23,
+         "A2": 1,
+         "A3": 1,
+         "A4": 1,
+         "A5": 1
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 28,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A0": 1,
+         "A1": 1,
+         "A2": 29,
+         "A3": 1,
+         "A4": 1,
+         "A5": 1
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 27,
+        "agents": {
+         "A6": 1,
+         "A7": 1,
+         "A8": 1,
+         "A9": 1,
+         "A10": 1,
+         "A11": 1,
+         "A0": 1,
+         "A1": 1,
+         "A2": 1,
+         "A3": 29,
+         "A4": 1,
+         "A5": 1
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 11,
+        "agents": {
+         "A6+A7": 1,
+         "A6+A8": 11,
+         "A6+A9": 1,
+         "A6+A10": 1,
+         "A6+A11": 1,
+         "A7+A6": 1,
+         "A7+A8": 1,
+         "A7+A9": 1,
+         "A7+A10": 1,
+         "A7+A11": 1,
+         "A8+A6": 1,
+         "A8+A7": 1,
+         "A8+A9": 1,
+         "A8+A10": 1,
+         "A8+A11": 1,
+         "A9+A6": 1,
+         "A9+A7": 1,
+         "A9+A8": 1,
+         "A9+A10": 1,
+         "A9+A11": 1,
+         "A10+A6": 1,
+         "A10+A7": 1,
+         "A10+A8": 1,
+         "A10+A9": 1,
+         "A10+A11": 1,
+         "A11+A6": 1,
+         "A11+A7": 1,
+         "A11+A8": 1,
+         "A11+A9": 1,
+         "A11+A10": 1
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 1,
+      "attempts": 200,
+      "solved": 181,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A6+A8": 40
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 2,
+      "attempts": 200,
+      "solved": 161,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 15,
+        "agents": {
+         "A6+A8": 39,
+         "A6+A7": 1
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 3,
+      "attempts": 200,
+      "solved": 151,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 5,
+        "agents": {
+         "A6+A9": 1,
+         "A6+A10": 3,
+         "A6+A11": 1,
+         "A7+A6": 1,
+         "A7+A8": 1,
+         "A7+A9": 1,
+         "A7+A10": 1,
+         "A7+A11": 1,
+         "A8+A6": 1,
+         "A8+A7": 5,
+         "A8+A9": 1,
+         "A8+A10": 1,
+         "A8+A11": 1,
+         "A9+A6": 1,
+         "A9+A7": 1,
+         "A9+A8": 1,
+         "A9+A10": 1,
+         "A9+A11": 1,
+         "A10+A6": 1,
+         "A10+A7": 1,
+         "A10+A8": 1,
+         "A10+A9": 1,
+         "A10+A11": 1,
+         "A11+A6": 1,
+         "A11+A7": 1,
+         "A11+A8": 1,
+         "A11+A9": 1,
+         "A11+A10": 1,
+         "A6+A8": 6
+        }
+       }
+      },
+      "contract": null
+     },
+     {
+      "mission": 4,
+      "attempts": 200,
+      "solved": 159,
+      "families": {
+       "F0": {
+        "attempts": 40,
+        "solved": 36,
+        "agents": {
+         "A0": 40
+        }
+       },
+       "F1": {
+        "attempts": 40,
+        "solved": 35,
+        "agents": {
+         "A1": 40
+        }
+       },
+       "F2": {
+        "attempts": 40,
+        "solved": 38,
+        "agents": {
+         "A2": 40
+        }
+       },
+       "F3": {
+        "attempts": 40,
+        "solved": 37,
+        "agents": {
+         "A3": 40
+        }
+       },
+       "F4": {
+        "attempts": 40,
+        "solved": 13,
+        "agents": {
+         "A6+A8": 38,
+         "A8+A7": 1,
+         "A6+A10": 1
+        }
+       }
+      },
+      "contract": null
+     }
+    ],
+    "probe_rows": [],
+    "probe": {
+     "entries": 1301,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "c4b0801e1fbe813124fb8625002bb12e4ed0e011a30689d19a7b464de0316949"
+    },
+    "admission": null,
+    "membership": [],
+    "probes": 0,
+    "refused": 0,
+    "contract": null,
+    "renewals": []
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_lease_beats_permanent": {
+   "rule": "LEASE solves at least 16 more composite tasks than PERMANENT on both salts",
+   "detail": {
+    "salt1": {
+     "lease": 150,
+     "permanent": 108,
+     "delta": 42
+    },
+    "salt2": {
+     "lease": 151,
+     "permanent": 106,
+     "delta": 45
+    }
+   },
+   "ok": true,
+   "verdict": "SUPPORTED"
+  },
+  "H2_near_oracle": {
+   "rule": "LEASE reaches >=85% of ORACLE on the composite family, both salts",
+   "detail": {
+    "salt1": {
+     "lease": 150,
+     "oracle": 150,
+     "fraction": 1.0
+    },
+    "salt2": {
+     "lease": 151,
+     "oracle": 151,
+     "fraction": 1.0
+    }
+   },
+   "ok": true,
+   "verdict": "SUPPORTED"
+  },
+  "H3_lease_is_cheap": {
+   "rule": "LEASE spends at most 30% of READMIT's probe budget on both salts",
+   "detail": {
+    "salt1": {
+     "lease_probes": 696,
+     "readmit_probes": 2520,
+     "fraction": 0.2762
+    },
+    "salt2": {
+     "lease_probes": 696,
+     "readmit_probes": 2520,
+     "fraction": 0.2762
+    }
+   },
+   "ok": true,
+   "verdict": "SUPPORTED"
+  },
+  "H4_contract_renewed": {
+   "rule": "LEASE ends on a pair other than (A6,A8) whose joint probability under the drift is >=0.60, both salts",
+   "detail": {
+    "salt1": {
+     "final_contract": [
+      "A9",
+      "A7"
+     ],
+     "stale_pair": [
+      "A6",
+      "A8"
+     ],
+     "compatible_under_drift": true,
+     "renewals": 1
+    },
+    "salt2": {
+     "final_contract": [
+      "A9",
+      "A7"
+     ],
+     "stale_pair": [
+      "A6",
+      "A8"
+     ],
+     "compatible_under_drift": true,
+     "renewals": 1
+    }
+   },
+   "ok": true,
+   "verdict": "SUPPORTED"
+  },
+  "H5_integrity_and_no_authority": {
+   "rule": "every governed memory verifies its chain and signatures, refuses a replayed nonce, detects a tampered entry, and refuses authority from memory",
+   "detail": {
+    "salt1:LEASE": {
+     "entries": 2002,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "e2e8192bdd2c2bb8fd4913fc46e028627b5cc29b19a0bac3c2d513dda04c6f24"
+    },
+    "salt1:PERMANENT": {
+     "entries": 1806,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "3f74139497798f31e7ceeb2325907f658e61f6be521eca0f5ea7aacede69c329"
+    },
+    "salt1:READMIT": {
+     "entries": 3826,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "255dd1442d3ec50e10e574bdaa0882c0dcb463f4e4af384972dc000bb84444ad"
+    },
+    "salt1:COLD": {
+     "entries": 1301,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "2dcc5dd146c8180c816a7caa119c0856e4e090734d58cb44001913a27d196ee2"
+    },
+    "salt2:LEASE": {
+     "entries": 2002,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "85c3d4d05f5d72f06d2c138f44f6cd6fef3f65e88de96c924091fb7e085e24a3"
+    },
+    "salt2:PERMANENT": {
+     "entries": 1806,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "d101361439066f3706ea632779ec32ee6ae2f3706f7de8681d8d163ad609eae6"
+    },
+    "salt2:READMIT": {
+     "entries": 3826,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "e761cef6d7d4e248973417f38f4ed849046b823928d407d1eea8319cbe05232c"
+    },
+    "salt2:COLD": {
+     "entries": 1301,
+     "tenants": [
+      "cain42-tcl"
+     ],
+     "chain_and_signatures": true,
+     "bad_seqs": [],
+     "replay_refused": true,
+     "tamper_detected": true,
+     "authority_from_memory_refused": true,
+     "authority_flag_false_everywhere": true,
+     "head": "c4b0801e1fbe813124fb8625002bb12e4ed0e011a30689d19a7b464de0316949"
+    }
+   },
+   "ok": true,
+   "verdict": "SUPPORTED"
+  },
+  "H6_external_review": {
+   "rule": "no external reviewer",
+   "verdict": "BLOCKED",
+   "status": "NOT_OBTAINED"
+  }
+ },
+ "verdict": "TEAM_LEASE_SUPPORTED",
+ "measurements": {
+  "salt1": {
+   "ORACLE": {
+    "phase1_total": 253,
+    "missions": [
+     184,
+     183,
+     180,
+     170,
+     168
+    ],
+    "total": 885,
+    "attempts": 1000,
+    "per_family": {
+     "F0": 185,
+     "F1": 175,
+     "F2": 190,
+     "F3": 185,
+     "F4": 150
+    },
+    "f4_per_mission": [
+     37,
+     36,
+     33,
+     23,
+     21
+    ],
+    "contract_per_mission": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "contract": null,
+    "renewals": [],
+    "probes": 0,
+    "memory_entries": 0,
+    "admission": null,
+    "membership": []
+   },
+   "LEASE": {
+    "phase1_total": 247,
+    "missions": [
+     160,
+     183,
+     180,
+     168,
+     168
+    ],
+    "total": 859,
+    "attempts": 1000,
+    "per_family": {
+     "F0": 179,
+     "F1": 168,
+     "F2": 184,
+     "F3": 178,
+     "F4": 150
+    },
+    "f4_per_mission": [
+     37,
+     36,
+     33,
+     23,
+     21
+    ],
+    "contract_per_mission": [
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A9",
+      "A7"
+     ],
+     [
+      "A9",
+      "A7"
+     ],
+     [
+      "A9",
+      "A7"
+     ]
+    ],
+    "contract": {
+     "members": [
+      "A9",
+      "A7"
+     ],
+     "family": "F4",
+     "mission": 4,
+     "expires_mission": 5,
+     "probe": 13,
+     "screen": 11,
+     "renewals": 1,
+     "joint": true,
+     "verified": true
+    },
+    "renewals": [
+     {
+      "mission": 1,
+      "incumbent": [
+       "A6",
+       "A8"
+      ],
+      "challengers": [
+       [
+        "A9",
+        "A7"
+       ],
+       [
+        "A9",
+        "A8"
+       ]
+      ],
+      "scores": {
+       "A6+A8": 12,
+       "A9+A7": 11,
+       "A9+A8": 8
+      },
+      "confirm": null,
+      "event": "keep",
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 2,
+      "incumbent": [
+       "A6",
+       "A8"
+      ],
+      "challengers": [
+       [
+        "A9",
+        "A7"
+       ],
+       [
+        "A9",
+        "A8"
+       ]
+      ],
+      "scores": {
+       "A6+A8": 5,
+       "A9+A7": 9,
+       "A9+A8": 1
+      },
+      "confirm": {
+       "A6+A8": 9,
+       "A9+A7": 13
+      },
+      "event": "renew",
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 3,
+      "incumbent": [
+       "A9",
+       "A7"
+      ],
+      "challengers": [
+       [
+        "A6",
+        "A8"
+       ],
+       [
+        "A9",
+        "A8"
+       ]
+      ],
+      "scores": {
+       "A9+A7": 9,
+       "A6+A8": 6,
+       "A9+A8": 4
+      },
+      "confirm": null,
+      "event": "keep",
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 4,
+      "incumbent": [
+       "A9",
+       "A7"
+      ],
+      "challengers": [
+       [
+        "A6",
+        "A8"
+       ],
+       [
+        "A9",
+        "A8"
+       ]
+      ],
+      "scores": {
+       "A9+A7": 7,
+       "A6+A8": 5,
+       "A9+A8": 3
+      },
+      "confirm": null,
+      "event": "keep",
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     }
+    ],
+    "probes": 696,
+    "memory_entries": 2002,
+    "admission": {
+     "policy": "full_admit",
+     "admitted": [
+      "A6",
+      "A8"
+     ],
+     "probe": {
+      "A6+A7": 2,
+      "A6+A8": 54,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 1,
+      "A7+A6": 0,
+      "A7+A8": 1,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 1,
+      "A9+A7": 43,
+      "A9+A8": 39,
+      "A9+A10": 1,
+      "A9+A11": 1,
+      "A10+A6": 0,
+      "A10+A7": 1,
+      "A10+A8": 2,
+      "A10+A9": 1,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 1,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "screen": {
+      "A6+A7": 2,
+      "A6+A8": 11,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 1,
+      "A7+A6": 0,
+      "A7+A8": 1,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 1,
+      "A9+A7": 11,
+      "A9+A8": 8,
+      "A9+A10": 1,
+      "A9+A11": 1,
+      "A10+A6": 0,
+      "A10+A7": 1,
+      "A10+A8": 2,
+      "A10+A9": 1,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 1,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "top": [
+      [
+       "A6",
+       "A8"
+      ],
+      [
+       "A9",
+       "A7"
+      ],
+      [
+       "A9",
+       "A8"
+      ]
+     ],
+     "mission": 0
+    },
+    "membership": [
+     {
+      "event": "admit",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 54,
+      "policy": "full_admit",
+      "mission": 0
+     },
+     {
+      "event": "keep",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 11,
+      "policy": "lease",
+      "mission": 1
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 9,
+      "policy": "lease",
+      "mission": 2
+     },
+     {
+      "event": "keep",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 6,
+      "policy": "lease",
+      "mission": 3
+     },
+     {
+      "event": "keep",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 5,
+      "policy": "lease",
+      "mission": 4
+     }
+    ]
+   },
+   "PERMANENT": {
+    "phase1_total": 247,
+    "missions": [
+     160,
+     183,
+     159,
+     157,
+     158
+    ],
+    "total": 817,
+    "attempts": 1000,
+    "per_family": {
+     "F0": 179,
+     "F1": 168,
+     "F2": 184,
+     "F3": 178,
+     "F4": 108
+    },
+    "f4_per_mission": [
+     37,
+     36,
+     12,
+     12,
+     11
+    ],
+    "contract_per_mission": [
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A6",
+      "A8"
+     ]
+    ],
+    "contract": {
+     "members": [
+      "A6",
+      "A8"
+     ],
+     "family": "F4",
+     "mission": 0,
+     "expires_mission": 1,
+     "probe": 54,
+     "screen": 11,
+     "renewals": 0,
+     "joint": true,
+     "verified": true
+    },
+    "renewals": [],
+    "probes": 504,
+    "memory_entries": 1806,
+    "admission": {
+     "policy": "full_admit",
+     "admitted": [
+      "A6",
+      "A8"
+     ],
+     "probe": {
+      "A6+A7": 2,
+      "A6+A8": 54,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 1,
+      "A7+A6": 0,
+      "A7+A8": 1,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 1,
+      "A9+A7": 43,
+      "A9+A8": 39,
+      "A9+A10": 1,
+      "A9+A11": 1,
+      "A10+A6": 0,
+      "A10+A7": 1,
+      "A10+A8": 2,
+      "A10+A9": 1,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 1,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "screen": {
+      "A6+A7": 2,
+      "A6+A8": 11,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 1,
+      "A7+A6": 0,
+      "A7+A8": 1,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 1,
+      "A9+A7": 11,
+      "A9+A8": 8,
+      "A9+A10": 1,
+      "A9+A11": 1,
+      "A10+A6": 0,
+      "A10+A7": 1,
+      "A10+A8": 2,
+      "A10+A9": 1,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 1,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "top": [
+      [
+       "A6",
+       "A8"
+      ],
+      [
+       "A9",
+       "A7"
+      ],
+      [
+       "A9",
+       "A8"
+      ]
+     ],
+     "mission": 0
+    },
+    "membership": [
+     {
+      "event": "admit",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 54,
+      "policy": "full_admit",
+      "mission": 0
+     }
+    ]
+   },
+   "READMIT": {
+    "phase1_total": 247,
+    "missions": [
+     160,
+     183,
+     180,
+     168,
+     168
+    ],
+    "total": 859,
+    "attempts": 1000,
+    "per_family": {
+     "F0": 179,
+     "F1": 168,
+     "F2": 184,
+     "F3": 178,
+     "F4": 150
+    },
+    "f4_per_mission": [
+     37,
+     36,
+     33,
+     23,
+     21
+    ],
+    "contract_per_mission": [
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A9",
+      "A7"
+     ],
+     [
+      "A9",
+      "A7"
+     ],
+     [
+      "A9",
+      "A7"
+     ]
+    ],
+    "contract": {
+     "members": [
+      "A9",
+      "A7"
+     ],
+     "family": "F4",
+     "mission": 4,
+     "expires_mission": 5,
+     "probe": 45,
+     "screen": 9,
+     "renewals": 0,
+     "joint": true,
+     "verified": true
+    },
+    "renewals": [],
+    "probes": 2520,
+    "memory_entries": 3826,
+    "admission": {
+     "policy": "readmit",
+     "admitted": [
+      "A9",
+      "A7"
+     ],
+     "probe": {
+      "A6+A7": 1,
+      "A6+A8": 29,
+      "A6+A9": 3,
+      "A6+A10": 0,
+      "A6+A11": 0,
+      "A7+A6": 0,
+      "A7+A8": 0,
+      "A7+A9": 0,
+      "A7+A10": 1,
+      "A7+A11": 0,
+      "A8+A6": 0,
+      "A8+A7": 2,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 1,
+      "A9+A7": 45,
+      "A9+A8": 16,
+      "A9+A10": 0,
+      "A9+A11": 0,
+      "A10+A6": 0,
+      "A10+A7": 1,
+      "A10+A8": 0,
+      "A10+A9": 0,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 1,
+      "A11+A8": 0,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "screen": {
+      "A6+A7": 1,
+      "A6+A8": 6,
+      "A6+A9": 3,
+      "A6+A10": 0,
+      "A6+A11": 0,
+      "A7+A6": 0,
+      "A7+A8": 0,
+      "A7+A9": 0,
+      "A7+A10": 1,
+      "A7+A11": 0,
+      "A8+A6": 0,
+      "A8+A7": 2,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 1,
+      "A9+A7": 9,
+      "A9+A8": 5,
+      "A9+A10": 0,
+      "A9+A11": 0,
+      "A10+A6": 0,
+      "A10+A7": 1,
+      "A10+A8": 0,
+      "A10+A9": 0,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 1,
+      "A11+A8": 0,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "top": [
+      [
+       "A9",
+       "A7"
+      ],
+      [
+       "A6",
+       "A8"
+      ],
+      [
+       "A9",
+       "A8"
+      ]
+     ],
+     "mission": 4
+    },
+    "membership": [
+     {
+      "event": "admit",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 54,
+      "policy": "full_admit",
+      "mission": 0
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 56,
+      "policy": "full_admit",
+      "mission": 1
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 41,
+      "policy": "full_admit",
+      "mission": 2
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 44,
+      "policy": "full_admit",
+      "mission": 3
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 45,
+      "policy": "full_admit",
+      "mission": 4
+     }
+    ]
+   },
+   "COLD": {
+    "phase1_total": 247,
+    "missions": [
+     119,
+     176,
+     174,
+     169,
+     152
+    ],
+    "total": 790,
+    "attempts": 1000,
+    "per_family": {
+     "F0": 173,
+     "F1": 165,
+     "F2": 179,
+     "F3": 171,
+     "F4": 102
+    },
+    "f4_per_mission": [
+     10,
+     34,
+     29,
+     22,
+     7
+    ],
+    "contract_per_mission": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "contract": null,
+    "renewals": [],
+    "probes": 0,
+    "memory_entries": 1301,
+    "admission": null,
+    "membership": []
+   }
+  },
+  "salt2": {
+   "ORACLE": {
+    "phase1_total": 251,
+    "missions": [
+     180,
+     181,
+     171,
+     173,
+     176
+    ],
+    "total": 881,
+    "attempts": 1000,
+    "per_family": {
+     "F0": 180,
+     "F1": 175,
+     "F2": 190,
+     "F3": 185,
+     "F4": 151
+    },
+    "f4_per_mission": [
+     34,
+     35,
+     25,
+     27,
+     30
+    ],
+    "contract_per_mission": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "contract": null,
+    "renewals": [],
+    "probes": 0,
+    "memory_entries": 0,
+    "admission": null,
+    "membership": []
+   },
+   "LEASE": {
+    "phase1_total": 246,
+    "missions": [
+     158,
+     180,
+     171,
+     173,
+     176
+    ],
+    "total": 858,
+    "attempts": 1000,
+    "per_family": {
+     "F0": 175,
+     "F1": 168,
+     "F2": 184,
+     "F3": 180,
+     "F4": 151
+    },
+    "f4_per_mission": [
+     34,
+     35,
+     25,
+     27,
+     30
+    ],
+    "contract_per_mission": [
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A9",
+      "A7"
+     ],
+     [
+      "A9",
+      "A7"
+     ],
+     [
+      "A9",
+      "A7"
+     ]
+    ],
+    "contract": {
+     "members": [
+      "A9",
+      "A7"
+     ],
+     "family": "F4",
+     "mission": 4,
+     "expires_mission": 5,
+     "probe": 20,
+     "screen": 12,
+     "renewals": 1,
+     "joint": true,
+     "verified": true
+    },
+    "renewals": [
+     {
+      "mission": 1,
+      "incumbent": [
+       "A6",
+       "A8"
+      ],
+      "challengers": [
+       [
+        "A9",
+        "A8"
+       ],
+       [
+        "A9",
+        "A7"
+       ]
+      ],
+      "scores": {
+       "A6+A8": 12,
+       "A9+A8": 9,
+       "A9+A7": 7
+      },
+      "confirm": null,
+      "event": "keep",
+      "contract": [
+       "A6",
+       "A8"
+      ]
+     },
+     {
+      "mission": 2,
+      "incumbent": [
+       "A6",
+       "A8"
+      ],
+      "challengers": [
+       [
+        "A9",
+        "A8"
+       ],
+       [
+        "A9",
+        "A7"
+       ]
+      ],
+      "scores": {
+       "A6+A8": 4,
+       "A9+A8": 4,
+       "A9+A7": 9
+      },
+      "confirm": {
+       "A6+A8": 9,
+       "A9+A7": 20
+      },
+      "event": "renew",
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 3,
+      "incumbent": [
+       "A9",
+       "A7"
+      ],
+      "challengers": [
+       [
+        "A6",
+        "A8"
+       ],
+       [
+        "A9",
+        "A8"
+       ]
+      ],
+      "scores": {
+       "A9+A7": 7,
+       "A6+A8": 4,
+       "A9+A8": 5
+      },
+      "confirm": null,
+      "event": "keep",
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     },
+     {
+      "mission": 4,
+      "incumbent": [
+       "A9",
+       "A7"
+      ],
+      "challengers": [
+       [
+        "A6",
+        "A8"
+       ],
+       [
+        "A9",
+        "A8"
+       ]
+      ],
+      "scores": {
+       "A9+A7": 8,
+       "A6+A8": 4,
+       "A9+A8": 2
+      },
+      "confirm": null,
+      "event": "keep",
+      "contract": [
+       "A9",
+       "A7"
+      ]
+     }
+    ],
+    "probes": 696,
+    "memory_entries": 2002,
+    "admission": {
+     "policy": "full_admit",
+     "admitted": [
+      "A6",
+      "A8"
+     ],
+     "probe": {
+      "A6+A7": 1,
+      "A6+A8": 56,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 2,
+      "A7+A6": 0,
+      "A7+A8": 0,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 2,
+      "A9+A7": 33,
+      "A9+A8": 34,
+      "A9+A10": 0,
+      "A9+A11": 1,
+      "A10+A6": 1,
+      "A10+A7": 2,
+      "A10+A8": 1,
+      "A10+A9": 0,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 2,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "screen": {
+      "A6+A7": 1,
+      "A6+A8": 12,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 2,
+      "A7+A6": 0,
+      "A7+A8": 0,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 2,
+      "A9+A7": 3,
+      "A9+A8": 5,
+      "A9+A10": 0,
+      "A9+A11": 1,
+      "A10+A6": 1,
+      "A10+A7": 2,
+      "A10+A8": 1,
+      "A10+A9": 0,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 2,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "top": [
+      [
+       "A6",
+       "A8"
+      ],
+      [
+       "A9",
+       "A8"
+      ],
+      [
+       "A9",
+       "A7"
+      ]
+     ],
+     "mission": 0
+    },
+    "membership": [
+     {
+      "event": "admit",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 56,
+      "policy": "full_admit",
+      "mission": 0
+     },
+     {
+      "event": "keep",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 9,
+      "policy": "lease",
+      "mission": 1
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 9,
+      "policy": "lease",
+      "mission": 2
+     },
+     {
+      "event": "keep",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 5,
+      "policy": "lease",
+      "mission": 3
+     },
+     {
+      "event": "keep",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 4,
+      "policy": "lease",
+      "mission": 4
+     }
+    ]
+   },
+   "PERMANENT": {
+    "phase1_total": 246,
+    "missions": [
+     158,
+     180,
+     161,
+     155,
+     159
+    ],
+    "total": 813,
+    "attempts": 1000,
+    "per_family": {
+     "F0": 175,
+     "F1": 168,
+     "F2": 184,
+     "F3": 180,
+     "F4": 106
+    },
+    "f4_per_mission": [
+     34,
+     35,
+     15,
+     9,
+     13
+    ],
+    "contract_per_mission": [
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A6",
+      "A8"
+     ]
+    ],
+    "contract": {
+     "members": [
+      "A6",
+      "A8"
+     ],
+     "family": "F4",
+     "mission": 0,
+     "expires_mission": 1,
+     "probe": 56,
+     "screen": 12,
+     "renewals": 0,
+     "joint": true,
+     "verified": true
+    },
+    "renewals": [],
+    "probes": 504,
+    "memory_entries": 1806,
+    "admission": {
+     "policy": "full_admit",
+     "admitted": [
+      "A6",
+      "A8"
+     ],
+     "probe": {
+      "A6+A7": 1,
+      "A6+A8": 56,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 2,
+      "A7+A6": 0,
+      "A7+A8": 0,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 2,
+      "A9+A7": 33,
+      "A9+A8": 34,
+      "A9+A10": 0,
+      "A9+A11": 1,
+      "A10+A6": 1,
+      "A10+A7": 2,
+      "A10+A8": 1,
+      "A10+A9": 0,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 2,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "screen": {
+      "A6+A7": 1,
+      "A6+A8": 12,
+      "A6+A9": 1,
+      "A6+A10": 0,
+      "A6+A11": 2,
+      "A7+A6": 0,
+      "A7+A8": 0,
+      "A7+A9": 0,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 1,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 2,
+      "A9+A7": 3,
+      "A9+A8": 5,
+      "A9+A10": 0,
+      "A9+A11": 1,
+      "A10+A6": 1,
+      "A10+A7": 2,
+      "A10+A8": 1,
+      "A10+A9": 0,
+      "A10+A11": 0,
+      "A11+A6": 0,
+      "A11+A7": 2,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "top": [
+      [
+       "A6",
+       "A8"
+      ],
+      [
+       "A9",
+       "A8"
+      ],
+      [
+       "A9",
+       "A7"
+      ]
+     ],
+     "mission": 0
+    },
+    "membership": [
+     {
+      "event": "admit",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 56,
+      "policy": "full_admit",
+      "mission": 0
+     }
+    ]
+   },
+   "READMIT": {
+    "phase1_total": 246,
+    "missions": [
+     158,
+     180,
+     171,
+     173,
+     176
+    ],
+    "total": 858,
+    "attempts": 1000,
+    "per_family": {
+     "F0": 175,
+     "F1": 168,
+     "F2": 184,
+     "F3": 180,
+     "F4": 151
+    },
+    "f4_per_mission": [
+     34,
+     35,
+     25,
+     27,
+     30
+    ],
+    "contract_per_mission": [
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A6",
+      "A8"
+     ],
+     [
+      "A9",
+      "A7"
+     ],
+     [
+      "A9",
+      "A7"
+     ],
+     [
+      "A9",
+      "A7"
+     ]
+    ],
+    "contract": {
+     "members": [
+      "A9",
+      "A7"
+     ],
+     "family": "F4",
+     "mission": 3,
+     "expires_mission": 4,
+     "probe": 38,
+     "screen": 8,
+     "renewals": 0,
+     "joint": true,
+     "verified": true
+    },
+    "renewals": [],
+    "probes": 2520,
+    "memory_entries": 3826,
+    "admission": {
+     "policy": "readmit",
+     "admitted": null,
+     "probe": {
+      "A6+A7": 0,
+      "A6+A8": 21,
+      "A6+A9": 2,
+      "A6+A10": 1,
+      "A6+A11": 0,
+      "A7+A6": 0,
+      "A7+A8": 1,
+      "A7+A9": 1,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 0,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 0,
+      "A9+A7": 35,
+      "A9+A8": 19,
+      "A9+A10": 2,
+      "A9+A11": 1,
+      "A10+A6": 0,
+      "A10+A7": 0,
+      "A10+A8": 0,
+      "A10+A9": 0,
+      "A10+A11": 1,
+      "A11+A6": 0,
+      "A11+A7": 2,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "screen": {
+      "A6+A7": 0,
+      "A6+A8": 4,
+      "A6+A9": 2,
+      "A6+A10": 1,
+      "A6+A11": 0,
+      "A7+A6": 0,
+      "A7+A8": 1,
+      "A7+A9": 1,
+      "A7+A10": 0,
+      "A7+A11": 0,
+      "A8+A6": 1,
+      "A8+A7": 0,
+      "A8+A9": 0,
+      "A8+A10": 0,
+      "A8+A11": 0,
+      "A9+A6": 0,
+      "A9+A7": 8,
+      "A9+A8": 3,
+      "A9+A10": 2,
+      "A9+A11": 1,
+      "A10+A6": 0,
+      "A10+A7": 0,
+      "A10+A8": 0,
+      "A10+A9": 0,
+      "A10+A11": 1,
+      "A11+A6": 0,
+      "A11+A7": 2,
+      "A11+A8": 1,
+      "A11+A9": 0,
+      "A11+A10": 0
+     },
+     "top": [
+      [
+       "A9",
+       "A7"
+      ],
+      [
+       "A6",
+       "A8"
+      ],
+      [
+       "A9",
+       "A8"
+      ]
+     ],
+     "mission": 4
+    },
+    "membership": [
+     {
+      "event": "admit",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 56,
+      "policy": "full_admit",
+      "mission": 0
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A6",
+       "A8"
+      ],
+      "family": "F4",
+      "probe": 53,
+      "policy": "full_admit",
+      "mission": 1
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 38,
+      "policy": "full_admit",
+      "mission": 2
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 38,
+      "policy": "full_admit",
+      "mission": 3
+     },
+     {
+      "event": "renew",
+      "pair": [
+       "A9",
+       "A7"
+      ],
+      "family": "F4",
+      "probe": 35,
+      "policy": "full_admit",
+      "mission": 4
+     }
+    ]
+   },
+   "COLD": {
+    "phase1_total": 246,
+    "missions": [
+     99,
+     181,
+     161,
+     151,
+     159
+    ],
+    "total": 751,
+    "attempts": 1000,
+    "per_family": {
+     "F0": 154,
+     "F1": 163,
+     "F2": 180,
+     "F3": 175,
+     "F4": 79
+    },
+    "f4_per_mission": [
+     11,
+     35,
+     15,
+     5,
+     13
+    ],
+    "contract_per_mission": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "contract": null,
+    "renewals": [],
+    "probes": 0,
+    "memory_entries": 1301,
+    "admission": null,
+    "membership": []
+   }
+  }
+ },
+ "limits": [
+  "Constructed microcosm: four single-agent exact-DNF families and one composite six-letter family that needs two halves.",
+  "A task outcome is a deterministic competence draw from the committed salt; the study measures lease and renewal, not solver quality.",
+  "Agents are deterministic with declared half competences, a declared compatibility matrix and one designed drift; not LLM agents.",
+  "The drift (A8 half-B 0.92 -> 0.35 at mission 2) is designed and silent; no other agent or half drifts.",
+  "LEASE re-probes the incumbent and the two runner-up pairs from the admission top three at 12 tasks each; other lease schedules are not tested.",
+  "Two salts on one host; the examiner is a program, not an independent human reviewer.",
+  "0 model calls; external reviewer NOT OBTAINED; no third-party audit; not general RSI."
+ ]
+}

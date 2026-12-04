@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS manifest signature\nPASS declared files present\nPASS file hashes\nPASS merkle root\nPASS tool hash matches report\nPASS tool imports stdlib only\nPASS tool has no CAIN import\nPASS no model calls\nPASS differential agrees\nPASS all attacks rejected\nPASS two tenants\nPASS shipped tool verifies the shipped payload\nPASS tool heads match the report\nPASS remote host differs and verified\nPASS verdict matches hypotheses\nPASS ordering disclosed\nPASS omega seal not yet issued (pre-seal copy)\nPASS external review recorded\n18/18 checks passed",
+ "passed": true
+}

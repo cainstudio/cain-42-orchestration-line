@@ -1,0 +1,83 @@
+{
+ "schema": "cain42.exs.public_check.v1",
+ "checks": [
+  {
+   "name": "https://cainstudio.online page",
+   "ok": true
+  },
+  {
+   "name": "https://cainstudio.online snapshot",
+   "ok": true
+  },
+  {
+   "name": "https://cainstudio.online tamper",
+   "ok": true
+  },
+  {
+   "name": "https://mcpgate.online page",
+   "ok": true
+  },
+  {
+   "name": "https://mcpgate.online snapshot",
+   "ok": true
+  },
+  {
+   "name": "https://mcpgate.online tamper",
+   "ok": true
+  },
+  {
+   "name": "https://clawx.click page",
+   "ok": true
+  },
+  {
+   "name": "https://clawx.click snapshot",
+   "ok": true
+  },
+  {
+   "name": "https://clawx.click tamper",
+   "ok": true
+  },
+  {
+   "name": "https://vicentenoriega-cain-42.static.hf.space page",
+   "ok": true
+  },
+  {
+   "name": "https://vicentenoriega-cain-42.static.hf.space snapshot",
+   "ok": true
+  },
+  {
+   "name": "https://vicentenoriega-cain-42.static.hf.space tamper",
+   "ok": true
+  },
+  {
+   "name": "https://cainstudio.online block under portal",
+   "ok": true
+  },
+  {
+   "name": "https://mcpgate.online block under portal",
+   "ok": true
+  },
+  {
+   "name": "https://clawx.click block under portal",
+   "ok": true
+  },
+  {
+   "name": "claim present",
+   "ok": true
+  },
+  {
+   "name": "history chapter",
+   "ok": true
+  },
+  {
+   "name": "llms entry",
+   "ok": true
+  },
+  {
+   "name": "bundle manifest served",
+   "ok": true
+  }
+ ],
+ "passed": 19,
+ "total": 19
+}

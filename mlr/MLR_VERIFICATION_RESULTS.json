@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS manifest signature\nPASS declared files present\nPASS file hashes\nPASS merkle root\nPASS preregistration hash\nPASS salt commitments\nPASS seven hypotheses\nPASS no model calls\nPASS two tenants\nPASS acme ledger verifies\nPASS acme inner receipts\nPASS acme three acks\nPASS acme anchor\nPASS acme tampered digest rejected\nPASS acme two-party rejects all\nPASS acme attack table matches\nPASS globex ledger verifies\nPASS globex inner receipts\nPASS globex three acks\nPASS globex anchor\nPASS globex tampered digest rejected\nPASS globex two-party rejects all\nPASS globex attack table matches\nPASS operator-only blind to the five rewrites\nPASS cross-host ran\nPASS cross-host machine differs\nPASS cross-host verified\nPASS cross-host heads match\nPASS verdict matches hypotheses\nPASS omega seal not yet issued (pre-seal copy)\nPASS external review recorded\n31/31 checks passed",
+ "passed": true
+}

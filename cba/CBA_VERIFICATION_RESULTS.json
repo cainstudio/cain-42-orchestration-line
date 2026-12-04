@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.cba.verification.v1",
+ "command": "python3 -I verify_cba_offline.py <bundle>",
+ "exit": 0,
+ "output": "280/280 checks passed\n"
+}

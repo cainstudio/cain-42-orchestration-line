@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.trg.verification.v1",
+ "command": "python3 -I verify_trg_offline.py <bundle>",
+ "exit": 0,
+ "output": "241/241 checks passed\n"
+}

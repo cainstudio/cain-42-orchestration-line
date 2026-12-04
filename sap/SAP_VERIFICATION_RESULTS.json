@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.sap.verification.v1",
+ "command": "python3 -I verify_sap_offline.py <bundle>",
+ "exit": 0,
+ "output": "333/333 checks passed\n"
+}

@@ -1,0 +1,5 @@
+{
+ "schema": "cain42.tcl.verification.v1",
+ "returncode": 0,
+ "output": "172/172 checks passed\n"
+}

@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.rhv.verification.v1",
+ "command": "python3 -I verify_rhv_offline.py <bundle>",
+ "exit": 0,
+ "output": "521/521 checks passed\n"
+}
